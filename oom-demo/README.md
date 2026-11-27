@@ -19,6 +19,12 @@ curl -v http://localhost:8090/api/oom
 
 The request does not complete successfully. The controller retains 1 MiB byte arrays until the JVM cannot allocate another array. Spring logs the failure, and the JVM writes a heap dump when started with the recommended options.
 
+## Postman Collection
+
+Import `src/main/resources/jvm_fine_tuning.postman_collection.json` into Postman to run the local failure-lab requests without manually entering each URL. The collection targets `http://localhost:8090` and includes heap OOM, metaspace OOM, native-thread OOM, and deadlock/high-CPU requests.
+
+Each request deliberately destabilizes the application. Run one failure scenario at a time and restart the application before moving to the next scenario.
+
 ## Metaspace OOM
 
 Use the IntelliJ `OomMetaspaceApplication` configuration, or run with a larger Java heap and a deliberately constrained metaspace:

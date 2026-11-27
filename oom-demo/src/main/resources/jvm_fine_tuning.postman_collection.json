@@ -74,7 +74,7 @@
 				"method": "GET",
 				"header": [],
 				"url": {
-					"raw": "http://localhost:8090/api/oom/threads",
+					"raw": "http://localhost:8090/api/concurrency/deadlock-high-cpu",
 					"protocol": "http",
 					"host": [
 						"localhost"
@@ -82,8 +82,8 @@
 					"port": "8090",
 					"path": [
 						"api",
-						"oom",
-						"threads"
+						"concurrency",
+						"deadlock-high-cpu"
 					]
 				}
 			},
