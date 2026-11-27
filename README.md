@@ -1,6 +1,12 @@
-# OOM Demo
+# JVM Fine Tuning Labs
 
 This application intentionally exhausts the Java heap for profiler and root-cause-analysis practice. Do not deploy it outside an isolated local environment.
+
+The Maven launch commands below assume this working directory:
+
+```bash
+cd oom-demo
+```
 
 ## Run
 
