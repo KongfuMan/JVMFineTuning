@@ -1,0 +1,93 @@
+{
+	"info": {
+		"_postman_id": "b3a2c9bc-27c5-460f-ae6f-5bef7ccb2862",
+		"name": "jvm_fine_tuning",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "5197623"
+	},
+	"item": [
+		{
+			"name": "oom",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:8090/api/oom",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8090",
+					"path": [
+						"api",
+						"oom"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "metaspaceOOM",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:8090/api/oom/metaspace",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8090",
+					"path": [
+						"api",
+						"oom",
+						"metaspace"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "threadsOOM",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:8090/api/oom/threads",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8090",
+					"path": [
+						"api",
+						"oom",
+						"threads"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "deadlock",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:8090/api/oom/threads",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8090",
+					"path": [
+						"api",
+						"oom",
+						"threads"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}

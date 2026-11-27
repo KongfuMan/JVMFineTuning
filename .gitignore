@@ -1,0 +1,7 @@
+.DS_Store
+jmeter.log
+
+.idea/*
+!.idea/.gitignore
+!.idea/runConfigurations/
+!.idea/runConfigurations/*.xml

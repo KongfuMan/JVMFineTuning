@@ -1,0 +1,11 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="OomMetaspaceApplication" type="Application" factoryName="Application">
+    <option name="MAIN_CLASS_NAME" value="com.webapps.oomdemo.OomDemoApplication" />
+    <module name="oom-demo" />
+    <option name="VM_PARAMETERS" value="-Xms256m -Xmx256m -XX:MetaspaceSize=64m -XX:MaxMetaspaceSize=64m -XX:+HeapDumpOnOutOfMemoryError -XX:HeapDumpPath=heap/metaspace-heapdump.hprof -Xlog:gc*,metaspace:file=log/gc-metaspace.log:time,uptime,level,tags" />
+    <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/oom-demo" />
+    <method v="2">
+      <option name="Make" enabled="true" />
+    </method>
+  </configuration>
+</component>

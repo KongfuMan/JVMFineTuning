@@ -1,0 +1,11 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="OomThreadsApplication" type="Application" factoryName="Application">
+    <option name="MAIN_CLASS_NAME" value="com.webapps.oomdemo.OomDemoApplication" />
+    <module name="oom-demo" />
+    <option name="VM_PARAMETERS" value="-Xms128m -Xmx128m -Xss1m -XX:+HeapDumpOnOutOfMemoryError -XX:HeapDumpPath=heap/thread-heapdump.hprof -Xlog:gc*:file=log/gc-threads.log:time,uptime,level,tags" />
+    <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/oom-demo" />
+    <method v="2">
+      <option name="Make" enabled="true" />
+    </method>
+  </configuration>
+</component>
